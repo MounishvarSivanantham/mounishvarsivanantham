@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400" role="img" aria-label="LegalDocuLex — AI-Powered Contract Assistant">
+<title>LegalDocuLex — AI-Powered Contract Assistant</title>
+<style>
+  .s{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif} .m{font-family:Consolas, 'SF Mono', Menlo, 'Liberation Mono', 'Courier New', monospace}
+  .fu{opacity:0;animation:fu .9s cubic-bezier(.2,.8,.2,1) forwards}
+  .sl{opacity:0;animation:sl .9s cubic-bezier(.2,.8,.2,1) forwards}
+  .sr{opacity:0;animation:sr .9s cubic-bezier(.2,.8,.2,1) forwards}
+  .pop{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .55s cubic-bezier(.3,1.5,.5,1) forwards}
+  .zoom{opacity:0;transform-box:fill-box;transform-origin:center;animation:zm .8s cubic-bezier(.2,.8,.2,1) forwards}
+  .bob{animation:bob 6s ease-in-out infinite}
+  .blob{animation:drift 18s ease-in-out infinite alternate}
+  @keyframes fu{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+  @keyframes sl{from{opacity:0;transform:translateX(-40px)}to{opacity:1;transform:none}}
+  @keyframes sr{from{opacity:0;transform:translateX(40px)}to{opacity:1;transform:none}}
+  @keyframes pop{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:none}}
+  @keyframes zm{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:none}}
+  @keyframes bob{50%{transform:translateY(-7px)}}
+  @keyframes drift{to{transform:translate(50px,30px) scale(1.12)}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;transform:none!important}}
+
+  .hi{opacity:0;animation:hi 2.8s linear infinite}
+  .nd{animation:nd 2.8s cubic-bezier(.2,.8,.2,1) infinite}
+  @keyframes hi{0%{opacity:0}6%,24%{opacity:1}32%,100%{opacity:0}}
+  @keyframes nd{0%{transform:none}6%,24%{transform:translateX(8px)}32%,100%{transform:none}}
+  .flow{animation:flow 1.2s linear infinite}
+  @keyframes flow{from{transform:translateY(-6px);opacity:0}30%{opacity:1}to{transform:translateY(16px);opacity:0}}
+</style>
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4f46e5"/><stop offset=".5" stop-color="#7c3aed"/><stop offset="1" stop-color="#db2777"/></linearGradient>
+  <linearGradient id="gd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f46e5"/><stop offset=".5" stop-color="#7c3aed"/><stop offset="1" stop-color="#db2777"/></linearGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#4f46e5" fill-opacity=".12"/></pattern>
+  <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="50"/></filter>
+  <filter id="sh" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#1e1b4b" flood-opacity=".14"/></filter>
+  <filter id="shs" x="-10%" y="-20%" width="120%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1e1b4b" flood-opacity=".10"/></filter>
+<clipPath id="cp2"><rect x="2" y="2" width="996" height="380" rx="20"/></clipPath><linearGradient id="st2" x1="0" x2="1"><stop offset="0" stop-color="#4f46e5"/><stop offset="1" stop-color="#0284c7"/></linearGradient><linearGradient id="tn2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef0ff"/><stop offset="1" stop-color="#e8f4fd"/></linearGradient></defs>
+<g class="fu" style="animation-delay:0.10s">
+<rect x="2" y="2" width="996" height="380" rx="20" fill="#fff" stroke="#e3e6ef" filter="url(#sh)"/>
+<g clip-path="url(#cp2)"><rect x="560" y="0" width="440" height="400" fill="url(#tn2)"/><rect x="0" y="0" width="1000" height="5" fill="url(#st2)"/></g>
+<text x="32.0" y="52.0" class="m" font-size="11.5" font-weight="500" fill="#94a3b8" text-anchor="start" letter-spacing="1.2">AI · RAG · LEGALTECH</text>
+<text x="32.0" y="90.0" class="s" font-size="30" font-weight="800" fill="#0f172a" text-anchor="start" letter-spacing="-.8">LegalDocuLex</text>
+<text x="32.0" y="116.0" class="s" font-size="14" font-weight="400" fill="#94a3b8" text-anchor="start" >AI-Powered Contract Assistant</text>
+<g class="fu" style="animation-delay:0.50s"><text x="32.0" y="150.0" class="s" font-size="13" font-weight="700" fill="#0d9488" text-anchor="start" >✓</text>
+<text x="54.0" y="150.0" class="s" font-size="14.5" font-weight="400" fill="#475569" text-anchor="start" >AI-powered contract assistant that answers questions from</text>
+<text x="54.0" y="172.0" class="s" font-size="14.5" font-weight="400" fill="#475569" text-anchor="start" >uploaded legal PDF documents using RAG.</text>
+</g>
+<g class="fu" style="animation-delay:0.62s"><text x="32.0" y="200.0" class="s" font-size="13" font-weight="700" fill="#0d9488" text-anchor="start" >✓</text>
+<text x="54.0" y="200.0" class="s" font-size="14.5" font-weight="400" fill="#475569" text-anchor="start" >Text extraction, semantic chunking and Sentence Transformer</text>
+<text x="54.0" y="222.0" class="s" font-size="14.5" font-weight="400" fill="#475569" text-anchor="start" >embeddings stored in ChromaDB.</text>
+</g>
+<g class="fu" style="animation-delay:0.74s"><text x="32.0" y="250.0" class="s" font-size="13" font-weight="700" fill="#0d9488" text-anchor="start" >✓</text>
+<text x="54.0" y="250.0" class="s" font-size="14.5" font-weight="400" fill="#475569" text-anchor="start" >Reranking stage after retrieval to improve context relevance and</text>
+<text x="54.0" y="272.0" class="s" font-size="14.5" font-weight="400" fill="#475569" text-anchor="start" >answer quality.</text>
+</g>
+<g class="pop" style="animation-delay:0.90s"><rect x="32.0" y="308" width="60.1" height="24" rx="7" fill="#f1f2f8"/><text x="41.0" y="324.5" class="m" font-size="11.5" font-weight="500" fill="#475569" text-anchor="start" >Python</text></g>
+<g class="pop" style="animation-delay:0.96s"><rect x="99.1" y="308" width="88.1" height="24" rx="7" fill="#f1f2f8"/><text x="108.1" y="324.5" class="m" font-size="11.5" font-weight="500" fill="#475569" text-anchor="start" >OpenAI API</text></g>
+<g class="pop" style="animation-delay:1.02s"><rect x="194.2" y="308" width="81.1" height="24" rx="7" fill="#f1f2f8"/><text x="203.2" y="324.5" class="m" font-size="11.5" font-weight="500" fill="#475569" text-anchor="start" >Streamlit</text></g>
+<g class="pop" style="animation-delay:1.08s"><rect x="282.4" y="308" width="67.1" height="24" rx="7" fill="#f1f2f8"/><text x="291.4" y="324.5" class="m" font-size="11.5" font-weight="500" fill="#475569" text-anchor="start" >PyMuPDF</text></g>
+<g class="pop" style="animation-delay:1.14s"><rect x="32.0" y="340" width="165.3" height="24" rx="7" fill="#f1f2f8"/><text x="41.0" y="356.5" class="m" font-size="11.5" font-weight="500" fill="#475569" text-anchor="start" >Sentence Transformers</text></g>
+<g class="pop" style="animation-delay:1.20s"><rect x="204.3" y="340" width="74.1" height="24" rx="7" fill="#f1f2f8"/><text x="213.3" y="356.5" class="m" font-size="11.5" font-weight="500" fill="#475569" text-anchor="start" >ChromaDB</text></g>
+<text x="590.0" y="55.0" class="m" font-size="11.5" font-weight="500" fill="#94a3b8" text-anchor="start" letter-spacing="1.2">RAG PIPELINE</text>
+<g class="sr" style="animation-delay:0.50s"><g class="nd" style="animation-delay:1.2s"><rect x="590" y="71" width="370" height="52" rx="12" fill="#fff" stroke="#e3e6ef" filter="url(#shs)"/><rect x="590" y="71" width="370" height="52" rx="12" fill="none" stroke="#4f46e5" stroke-width="2" class="hi" style="animation-delay:1.2s"/><rect x="600" y="81" width="32" height="32" rx="9" fill="#eef0ff"/><text x="616.0" y="102.0" class="s" font-size="15" font-weight="600" fill="#0f172a" text-anchor="middle" >📄</text><text x="644.0" y="94.0" class="s" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start" >PDF → text</text><text x="644.0" y="111.0" class="s" font-size="12" font-weight="400" fill="#94a3b8" text-anchor="start" >PyMuPDF extraction</text></g></g>
+<line x1="616" y1="123" x2="616" y2="141" stroke="#e3e6ef" stroke-width="2"/><rect x="615" y="123" width="2" height="7" fill="#4f46e5" class="flow" style="animation-delay:0.0s"/>
+<g class="sr" style="animation-delay:0.62s"><g class="nd" style="animation-delay:1.9s"><rect x="590" y="141" width="370" height="52" rx="12" fill="#fff" stroke="#e3e6ef" filter="url(#shs)"/><rect x="590" y="141" width="370" height="52" rx="12" fill="none" stroke="#4f46e5" stroke-width="2" class="hi" style="animation-delay:1.9s"/><rect x="600" y="151" width="32" height="32" rx="9" fill="#eef0ff"/><text x="616.0" y="172.0" class="s" font-size="15" font-weight="600" fill="#0f172a" text-anchor="middle" >✂</text><text x="644.0" y="164.0" class="s" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start" >Chunks → embeddings</text><text x="644.0" y="181.0" class="s" font-size="12" font-weight="400" fill="#94a3b8" text-anchor="start" >Sentence Transformers</text></g></g>
+<line x1="616" y1="193" x2="616" y2="211" stroke="#e3e6ef" stroke-width="2"/><rect x="615" y="193" width="2" height="7" fill="#4f46e5" class="flow" style="animation-delay:0.3s"/>
+<g class="sr" style="animation-delay:0.74s"><g class="nd" style="animation-delay:2.6s"><rect x="590" y="211" width="370" height="52" rx="12" fill="#fff" stroke="#e3e6ef" filter="url(#shs)"/><rect x="590" y="211" width="370" height="52" rx="12" fill="none" stroke="#4f46e5" stroke-width="2" class="hi" style="animation-delay:2.6s"/><rect x="600" y="221" width="32" height="32" rx="9" fill="#eef0ff"/><text x="616.0" y="242.0" class="s" font-size="15" font-weight="600" fill="#0f172a" text-anchor="middle" >◈</text><text x="644.0" y="234.0" class="s" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start" >Retrieve + rerank</text><text x="644.0" y="251.0" class="s" font-size="12" font-weight="400" fill="#94a3b8" text-anchor="start" >ChromaDB top-k</text></g></g>
+<line x1="616" y1="263" x2="616" y2="281" stroke="#e3e6ef" stroke-width="2"/><rect x="615" y="263" width="2" height="7" fill="#4f46e5" class="flow" style="animation-delay:0.6s"/>
+<g class="sr" style="animation-delay:0.86s"><g class="nd" style="animation-delay:3.3s"><rect x="590" y="281" width="370" height="52" rx="12" fill="#fff" stroke="#e3e6ef" filter="url(#shs)"/><rect x="590" y="281" width="370" height="52" rx="12" fill="none" stroke="#4f46e5" stroke-width="2" class="hi" style="animation-delay:3.3s"/><rect x="600" y="291" width="32" height="32" rx="9" fill="#eef0ff"/><text x="616.0" y="312.0" class="s" font-size="15" font-weight="600" fill="#0f172a" text-anchor="middle" >✦</text><text x="644.0" y="304.0" class="s" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start" >LLM answer</text><text x="644.0" y="321.0" class="s" font-size="12" font-weight="400" fill="#94a3b8" text-anchor="start" >grounded in the contract</text></g></g>
+</g>
+</svg>
